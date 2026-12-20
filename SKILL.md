@@ -1,6 +1,6 @@
 ---
 name: ansys-harmonic-acoustics
-description: "Ansys 2024 R2 谐波声学(声学)仿真的端到端能力: 给 STEP/STP 自动诊断几何、OpenCASCADE 提空气域、Workbench/Mechanical 自动设置(材料/网格/分析设置/声学边界/声学区域)、求解并取结果。"
+description: "Ansys 2024 R2 谐波声学(声学)仿真的端到端能力: 给 STEP/STP 自动诊断并修复模型(几何检查/问题排查)、OpenCASCADE 提空气域、Workbench/Mechanical 自动设置(材料/网格/分析设置/声学边界/声学区域)、求解并取结果。"
 ---
 
 # Ansys 谐波声学 端到端手册
